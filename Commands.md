@@ -73,4 +73,68 @@ sudo apt install -y nano vim
 # Outils d’archive / fichiers
 sudo apt install -y unzip tar
 ```
+## Étape 1 : Préparation du répertoire
+```bash
+# Créer un répertoire pour l'exercice
+mkdir -p ~/exam-web && cd ~/exam-web
+
+# Créer une page HTML simple
+cat > index.html << 'EOF'
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Examen Admin II</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Groupe 2TL1-7 - Examen</h1>
+    <p>Service web déployé avec succès !</p>
+    <p>Heure: $(date)</p>
+</body>
+</html>
+EOF
+```
+---
+
+## Étape 2 : Créer le Dockerfile
+```bash
+cat > Dockerfile << 'EOF'
+FROM nginx:alpine
+COPY index.html /usr/share/nginx/html/index.html
+EXPOSE 80
+EOF
+```
+---
+
+## Étape 3 : Construire et lancer le conteneur
+```bash
+docker build -t exam-web .
+
+docker run -d --name exam-web -p 8080:80 exam-web
+```
+
+> **Note :** Le port `8080` est utilisé pour éviter les conflits avec d'éventuels services déjà actifs sur le port `80`.
+
+#  Scénario : Envoyer un mail depuis votre serveur
+
+```bash
+docker ps | grep mailserver
+```
+
+### Envoi du mail
+
+```bash
+docker exec mailserver sendmail destinataire@example.com << EOF
+From: exam@l1-7.ephec-ti.be
+To: destinataire@example.com
+Subject: Test examen Admin II
+
+Ceci est un test d'envoi de mail pendant l'interrogation.
+
+Groupe: 2TL1-7
+EOF
+```
+---
+
+
 
