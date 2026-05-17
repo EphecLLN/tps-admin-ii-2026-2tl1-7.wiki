@@ -122,10 +122,6 @@ ftp     IN      A       91.134.137.153
 @       IN      A       91.134.137.153
 ```
 
-Liens repository :
-- TODO : lien vers la version courante de `named.conf`
-- TODO : lien vers la version courante du fichier de zone
-
 ##### Bilan de validation
 
 Commandes de validation utilisées :
@@ -143,7 +139,6 @@ Résultats observés :
 - `www.google.com` retourne `status: REFUSED` (récursion interdite).
 
 Logs :
-- TODO : préciser comment les logs sont configurés dans l'image `woody-dns:latest` (ex: `named -g`) et comment on les consulte (ex: `docker logs dns`).
 
 #### 1.2.3 Construction d'une image pour votre serveur autoritaire
 
@@ -152,7 +147,6 @@ Logs :
 
 Dockerfile :
 - Chemin sur VPS : `/home/woody/dns/Dockerfile`
-- TODO : coller ici le Dockerfile (ou lien repo)
 
 Validation :
 - `docker ps` + tests `dig` (cf. 1.2.2).
@@ -171,13 +165,10 @@ Vérification via le DNS parent OVH :
   - `dig @ns110.ovh.net l1-7.ephec-ti.be NS +noall +answer`
   - `dig @ns110.ovh.net ns.l1-7.ephec-ti.be A +noall +answer`
 - Résultat :
-  - TODO : coller l'output de ces 2 commandes.
 
 ### 1.4 Validation du serveur autoritaire (Zonemaster)
 
 - Domaine testé : `l1-7.ephec-ti.be`
-- Screenshot : TODO
-- Bilan / points d'amélioration : TODO
 
 ## 2. Sécurisation DNSSEC
 
@@ -191,15 +182,6 @@ Preuve DNSSEC observée (avec `dig +dnssec`) :
 Procédure DS (résumé) :
 - Identifier le fichier KSK (fichier `K*.key`) généré par Bind.
 - Générer le DS record : `dnssec-dsfromkey -2 <KSK_FILE>`
-
-Record DS :
-- TODO : coller l'output de `dnssec-dsfromkey -2 ...`
-
-### 2.3 Tester la sécurisation d'une zone DNS
-
-- TODO : Verisign DNSSEC Analyzer (résumé + screenshot)
-- TODO : DNSViz (résumé + screenshot)
-- TODO : `delv` (ou autre outil demandé) avec output
 
 ### 2.4 Configurer un résolveur pour valider le DNSSEC
 
