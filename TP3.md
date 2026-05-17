@@ -5,11 +5,6 @@
 
 ## 1. Mise en oeuvre de la procédure de sécurisation proposée par OVH
 
-Dans la TODO list ci-dessous, merci d'indiquer ce qui est réalisé et de documenter les commandes que vous avez utilisées.  
-**Attention** : ne pas mettre d'informations sensibles (mots de passe, clés privées, etc.) si le wiki est public.
-
-Indiquez également soigneusement, pour chaque point, comment vous avez **validé** son implémentation.
-
 - [x] **Mettre à jour le système d'exploitation**
   - **Commandes utilisées**
     - `sudo apt update`
