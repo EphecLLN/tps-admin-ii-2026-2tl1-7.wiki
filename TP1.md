@@ -168,13 +168,7 @@ Validation :
 1) Configuration ports :
 - Mapping : `-p 5353:53/udp` et `-p 5353:53/tcp`
 
-2) Trace Wireshark :
-- TODO : ajouter le screenshot montrant les échanges DNS (requête vers 127.0.0.1:5353 + réponse), par exemple avec :
-
 ```bash
 dig @127.0.0.1 -p 5353 www.google.com
 ```
 
-### 4.3 Container avec script Python
-
-TODO : à documenter (Dockerfile / script / commandes de build & run / validation).
