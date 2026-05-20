@@ -1,11 +1,4 @@
 # TP9 - Microservices et Message Broker
-
-## Introduction
-
-L'objectif de ce TP est d'ameliorer la **scalabilite** de l'application WoodyToys en adoptant une architecture de microservices et en introduisant une communication asynchrone via un *message broker*. Nous avons egalement renforce la securite de l'API Gateway par une limitation du debit (*rate limiting*).
-
-Les travaux s'appuient sur l'infrastructure Docker Swarm deja mise en place lors du TP8 (cache Redis, cluster a deux noeuds).
-
 ---
 
 ## 1. Microservices
