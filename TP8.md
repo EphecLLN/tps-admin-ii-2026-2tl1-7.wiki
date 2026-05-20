@@ -7,20 +7,6 @@
 
 ---
 
-## Table des matieres
-
-1. [Introduction](#1-introduction)
-2. [Mise en place du cluster Docker Swarm](#2-mise-en-place-du-cluster-docker-swarm)
-3. [Deploiement de l'application WoodyToys](#3-deploiement-de-lapplication-woodytoys)
-4. [Analyse de la robustesse](#4-analyse-de-la-robustesse)
-5. [Campagne de mesures initiale](#5-campagne-de-mesures-initiale)
-6. [Augmentation des replicas](#6-augmentation-des-replicas)
-7. [Mise en place du cache Redis](#7-mise-en-place-du-cache-redis)
-8. [Performances finales](#8-performances-finales)
-9. [Conclusion](#9-conclusion)
-
----
-
 ## 1. Introduction
 
 ### 1.1 Contexte
