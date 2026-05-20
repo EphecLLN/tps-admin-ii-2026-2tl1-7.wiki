@@ -1,6 +1,6 @@
 # TP7 : Sécurisation du service mail
 
-**Auteurs :** Azeno (et les membres du groupe)  
+**Auteurs :** MEURIE Gaulthier 
 **Date de réalisation :** 23 mars 2026
 
 ---
