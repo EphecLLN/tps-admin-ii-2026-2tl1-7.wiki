@@ -105,8 +105,7 @@ Pour assurer la haute disponibilite du point d'entree, mise en place de plusieur
 ; Zone DNS pour l1-7.ephec-ti.be
 $TTL 60
 @       IN      A       91.134.137.153
-@       IN      A       <IP_NODE2>
-@       IN      A       <IP_NODE3>
+@       IN      A       91.134.137.27
 www     IN      CNAME   @
 ```
 
