@@ -2,13 +2,6 @@
 
 **Auteurs :** MEURIE Gaulthier 
 **Date de réalisation :** 23 mars 2026
-
----
-
-## Introduction
-
-Ce TP a pour objectif de mettre en place et sécuriser un service mail complet sur un VPS. Nous avons utilisé l'image Docker `docker-mailserver` pour déployer un serveur mail fonctionnel avec support TLS, SPF, DKIM, DMARC et SpamAssassin. La sécurisation des communications et l'authentification du domaine ont été traitées afin d'obtenir un bon score de réputation pour l'envoi de mails.
-
 ---
 
 ## Environnement de travail et organisation
