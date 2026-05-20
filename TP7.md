@@ -77,8 +77,8 @@ docker exec mailserver cat /var/log/mail/mail.log | tail -10
 
 **Première évaluation avec MXToolbox :**
 
-- MX Lookup : ✅ `mail.l1-7.ephec-ti.be` (prio 10)
-- SMTP Test : ✅ Connexion établie
+- MX Lookup : `mail.l1-7.ephec-ti.be` (prio 10)
+- SMTP Test :  Connexion établie
 
 ### Réponses aux questions
 
