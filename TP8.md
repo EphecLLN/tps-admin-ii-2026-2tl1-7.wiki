@@ -454,24 +454,7 @@ Bottleneck persistant: /api/products/last (requete SQL)
 
 ---
 
-## 9. Conclusion
-
-### 9.1 Resume des acquis
-
-- Docker Swarm permet l'orchestration de conteneurs sur plusieurs noeuds
-- Le scaling horizontal n'est pas une solution universelle
-- Redis est efficace pour le cache des calculs lourds (gain 910x)
-- L'identification des bottlenecks est essentielle avant d'optimiser
-- Les healthchecks et placement constraints ameliorent la robustesse
-
-### 9.2 Recommandations pour WoodyToys
-
-- Court terme: Implementer Redis en production pour `/api/misc/heavy`
-- Moyen terme: Optimiser la requete SQL de `/api/products/last` (ajout d'index)
-- Long terme: Revoir le code applicatif pour eliminer les sleeps artificiels
-- Infrastructure: Ajouter un troisieme noeud worker pour meilleure resilience
-
-### 9.3 Commandes utiles pour la maintenance
+## 9. Commandes utiles pour la maintenance
 
 ```bash
 # Surveiller l'etat des services
